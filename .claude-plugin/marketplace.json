@@ -1,0 +1,1 @@
+{ "name": "loomi", "owner": { "name": "borhanslm" }, "plugins": [ { "name": "model-router", "source": "./mods/model-router", "description": "Complexity-based subagent model routing" } ] }
