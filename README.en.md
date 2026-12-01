@@ -96,8 +96,8 @@ loomi            # menu: status, admin link, pair a device, logs, update, backup
 - [x] **Server and admin panel:** one-line install, HTTPS, AI keys, QR device pairing
 - [x] **Android and Windows apps:** secure connection to your server
 - [x] **Capture and understand:** say or type anything; Loomi turns it into tasks, reminders, shopping and ideas
-- [ ] **Reminders:** timely notifications, a morning brief and an evening review
-- [ ] **Voice:** talk to Loomi and hear it answer in the voice you choose
+- [x] **Reminders:** timely notifications, a morning brief and an evening review
+- [x] **Voice:** talk to Loomi and hear it answer in the voice you choose
 - [ ] **"Hey Loomi"**, even with the screen off
 - [ ] **Your life, connected:** calendar, email, SMS, messengers
 - [ ] **Getting things done:** messages, orders, actions in apps, and later phone calls
